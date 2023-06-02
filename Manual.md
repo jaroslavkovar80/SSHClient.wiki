@@ -1,3 +1,26 @@
-* [Introduction](#Features)
+## Table of Contents
+* [Introduction](#Introduction)
 * [Features](#Features)
+* [Sections](#Sections)
 * [Requirements](#Requirements)
+
+## Introduction
+This is an SSH client developed to simplify the investigation of possible troubles of BnR Linux based hw as T-series, C-series. You can either take a single system overview snapshot or take it cyclically for a longer time period. So it is useful for investigation e.g. of possible memory leaks. <b>SSH ppt image must be installed on this target</b>. It is developed and maintained by the author of this app but is not an official B&R product. 
+***
+**Note:** _If you want to run only the app without Python installation, please download <b>SSHClient.exe</b> from folder dist. It is a single package (portable) with all dependencies created for Windows OS. So this runs out of the box._
+***
+
+<a name="Features"></a>
+## Features
+
+* Memory overview (table + chart)
+* Disk usage overview (table)
+* CPU usage overview (table)
+* dmesg logger
+* journal
+* manual command execution
+* export to excel
+
+<a name="Sections"></a>
+## Sections
+![](UML/wiki/1.png)
