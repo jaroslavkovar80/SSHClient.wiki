@@ -64,3 +64,15 @@ Each page has its own local buttons and actions of them are used only for an act
 
 <a name="Export"></a>
 ## Export to excel
+
+<a name="Requirements"></a>
+## Requirements
+**SSH PPT image must be installed on a target**. For more info ask at 2nd level HMI support. 
+
+The implementation itself is based on
+
+* Python 3.9 + packages
+* PyQT 5 + PyQTChart
+* Paramiko (SSH client)
+
+If you want to run only the app without Python installation, please download <b>SSHClient.exe</b> from folder dist. It is a single package (portable) with all dependencies created for Windows OS. So this runs out of the box.
