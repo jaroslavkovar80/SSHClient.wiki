@@ -23,4 +23,11 @@ This is an SSH client developed to simplify the investigation of possible troubl
 
 <a name="Sections"></a>
 ## Sections
-![](UML/wiki/1.png)
+
+The design of the application is split to 4 main sections:
+* A - main taskbar
+* B - pages navigation
+* C - page content with local functionality
+* D - application menu
+
+![](https://github.com/jaroslavkovar80/SSHClient/blob/master/UML/wiki/6.png)
