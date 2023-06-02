@@ -32,7 +32,30 @@ The design of the application is split to 4 main sections:
 
 ![](https://github.com/jaroslavkovar80/SSHClient/blob/master/UML/wiki/6.png)
 
-### main taskbar
-### pages navigation
-### page content with local functionality
-### application menu
+### Main taskbar
+about
+* Host IP address
+* Button - Connect/Disconnect
+* Button - Take a snapshot
+* Button - Start/Stop time
+* Time 
+* Button - Clear all
+
+### Pages navigation
+about
+* Memory
+* Disk usage
+* CPU usage
+* Dmesg
+* Journal
+* Command
+### Page content with local functionality
+about
+* Chart
+* Add
+* Remove
+* Clear
+### Application menu
+about
+* File
+* About
