@@ -33,29 +33,29 @@ The design of the application is split to 4 main sections:
 ![](https://github.com/jaroslavkovar80/SSHClient/blob/master/UML/wiki/6.png)
 
 ### Main taskbar
-This contains the main functionality of the application, it is used for handling connection to host, taking single system snapshots as well as cyclical ones.
-* Host IP address: IP address of a host with SSH server
-* Button - Connect/Disconnect: connect/disconnect to host
-* Button - Take a snapshot: takes a single complete system snapshots
-* Button - Start/Stop time: starts/stops cyclical system snapshots
-* Time: a period of cyclical snapshots
-* Button - Clear all: 
+This section contains the main functionality of the application, it is used for handling connection to host and taking single system snapshots as well as cyclical ones.
+* **Host IP address**: IP address of a host with SSH server
+* ** Button - Connect/Disconnect:** connect/disconnect to host
+* **Button - Take a snapshot:** takes a single complete system snapshots
+* **Button - Start/Stop time:** starts/stops cyclical system snapshots
+* **Time:** a period of cyclical snapshots
+* **Button - Clear all:** 
 
 ### Pages navigation
-about
-* Memory
-* Disk usage
-* CPU usage
-* Dmesg
-* Journal
-* Command
+Pages navigation bar.
+* **Memory** : Memory usage overview, more info about command https://www.a2hosting.com/kb/developer-corner/linux/determining-a-servers-memory-usage/ 
+* **Disk usage**: Disk usage overview, more info about command https://www.webhostface.com/kb/knowledgebase/ssh-df-command/
+* **CPU usage**: Process overview and cpu usage, more info about command https://www.webhostface.com/kb/knowledgebase/ssh-ps-command/
+* **Dmesg**: Messages from drivers,hw and from kernel, more info about command https://www.howtogeek.com/449335/how-to-use-the-dmesg-command-on-linux/
+* **Journal**: With journalctl, you can read logs, monitor the logs in real time, filter the logs based on time, service, severity and other parameters, more info about https://linuxhandbook.com/journalctl-command/
+* **Command**
 ### Page content with local functionality
 about
-* Chart
-* Add
-* Remove
-* Clear
+* **Chart**
+* **Add**
+* **Remove**
+* **Clear**
 ### Application menu
 about
-* File
-* About
+* **File**
+* **About**
