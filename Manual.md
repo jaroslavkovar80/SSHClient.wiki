@@ -2,8 +2,10 @@
 * [Introduction](#Introduction)
 * [Features](#Features)
 * [Sections](#Sections)
+* [Export](#Export)
 * [Requirements](#Requirements)
 
+<a name="Introduction"></a>
 ## Introduction
 This is an SSH client developed to simplify the investigation of possible troubles of BnR Linux based hw as T-series, C-series. You can either take a single system overview snapshot or take it cyclically for a longer time period. So it is useful for investigation e.g. of possible memory leaks. <b>SSH ppt image must be installed on this target</b>. It is developed and maintained by the author of this app but is not an official B&R product. 
 ***
@@ -59,3 +61,6 @@ Each page has its own local buttons and actions of them are used only for an act
 
 * **File:** export to excel file and close application
 * **About:** show about window
+
+<a name="Export"></a>
+## Export to excel
