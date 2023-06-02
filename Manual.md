@@ -50,12 +50,12 @@ Pages navigation bar.
 * **Journal**: With journalctl, you can read logs, monitor the logs in real time, filter the logs based on time, service, severity and other parameters, more info about https://linuxhandbook.com/journalctl-command/
 * **Command**
 ### Page content with local functionality
-about
-* **Chart**
-* **Add**
-* **Remove**
-* **Clear**
+Each page has its own local buttons and actions of them are used only for an active page. 
+* **Chart:** show records using chart
+* **Add**: record single snapshots only for an active page
+* **Remove:** remove a selected line from a table overview of an active page
+* **Clear:** remove all lines from a table overview of an active page
 ### Application menu
-It is used for
-* **File**
-* **About**
+
+* **File:** export to excel file and close application
+* **About:** show about window
