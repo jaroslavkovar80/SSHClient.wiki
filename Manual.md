@@ -35,7 +35,7 @@ The design of the application is split to 4 main sections:
 ### Main taskbar
 This section contains the main functionality of the application, it is used for handling connection to host and taking single system snapshots as well as cyclical ones.
 * **Host IP address**: IP address of a host with SSH server
-* ** Button - Connect/Disconnect:** connect/disconnect to host
+* **Button - Connect/Disconnect:** connect/disconnect to host
 * **Button - Take a snapshot:** takes a single complete system snapshots
 * **Button - Start/Stop time:** starts/stops cyclical system snapshots
 * **Time:** a period of cyclical snapshots
@@ -43,7 +43,7 @@ This section contains the main functionality of the application, it is used for 
 
 ### Pages navigation
 Pages navigation bar.
-* **Memory** : Memory usage overview, more info about command https://www.a2hosting.com/kb/developer-corner/linux/determining-a-servers-memory-usage/ 
+* **Memory**: Memory usage overview, more info about command https://www.a2hosting.com/kb/developer-corner/linux/determining-a-servers-memory-usage/ 
 * **Disk usage**: Disk usage overview, more info about command https://www.webhostface.com/kb/knowledgebase/ssh-df-command/
 * **CPU usage**: Process overview and cpu usage, more info about command https://www.webhostface.com/kb/knowledgebase/ssh-ps-command/
 * **Dmesg**: Messages from drivers,hw and from kernel, more info about command https://www.howtogeek.com/449335/how-to-use-the-dmesg-command-on-linux/
@@ -56,6 +56,6 @@ about
 * **Remove**
 * **Clear**
 ### Application menu
-about
+It is used for
 * **File**
 * **About**
