@@ -63,7 +63,8 @@ Each page has its own local buttons and actions of them are used only for an act
 * **About:** show about window
 
 <a name="Export"></a>
-## Export to excel
+## Export to Excel
+Table content from all pages can be exported as raw values in format for Excel. For each page in the application, a new Excel sheet is created. Excel format was selected because this tool can be used for data filtering or visualization in charts.
 
 <a name="Requirements"></a>
 ## Requirements
