@@ -31,3 +31,8 @@ The design of the application is split to 4 main sections:
 * D - application menu
 
 ![](https://github.com/jaroslavkovar80/SSHClient/blob/master/UML/wiki/6.png)
+
+### main taskbar
+### pages navigation
+### page content with local functionality
+### application menu
