@@ -33,13 +33,13 @@ The design of the application is split to 4 main sections:
 ![](https://github.com/jaroslavkovar80/SSHClient/blob/master/UML/wiki/6.png)
 
 ### Main taskbar
-about
-* Host IP address
-* Button - Connect/Disconnect
-* Button - Take a snapshot
-* Button - Start/Stop time
-* Time 
-* Button - Clear all
+This contains the main functionality of the application, it is used for handling connection to host, taking single system snapshots as well as cyclical ones.
+* Host IP address: IP address of a host with SSH server
+* Button - Connect/Disconnect: connect/disconnect to host
+* Button - Take a snapshot: takes a single complete system snapshots
+* Button - Start/Stop time: starts/stops cyclical system snapshots
+* Time: a period of cyclical snapshots
+* Button - Clear all: 
 
 ### Pages navigation
 about
